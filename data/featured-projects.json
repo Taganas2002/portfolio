@@ -1,5 +1,14 @@
 [
   {
+    "id": 5,
+    "name": "Technicel",
+    "subtitle": "Technician Management System",
+    "description": "An internal app for admins and technicians. Admins track technicians, active work lists, drops, and day-off requests. Technicians sign in with a NIP and password and manage their own drop lists.",
+    "tags": ["React", "TypeScript", "Vite", "Java 17", "Spring Boot", "MySQL", "JWT"],
+    "demo": "http://droptech.duckdns.org:8080/login",
+    "image": "/projects/technicel-tms.png"
+  },
+  {
     "id": 4,
     "name": "WSP Index Admission Analysis",
     "subtitle": "Investech Hackathon",
