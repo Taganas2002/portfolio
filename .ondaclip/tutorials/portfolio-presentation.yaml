@@ -1,0 +1,272 @@
+# Draft by Ondaclip: review before shooting.
+id: portfolio-presentation
+account: viewer
+title:
+  en-US: Portfolio Presentation
+  fr-CA: Présentation du portfolio
+clock: "09:30"
+steps:
+  - id: professional-introduction
+    title:
+      en-US: Professional Introduction
+      fr-CA: Présentation professionnelle
+    start: /portfolio/
+    shots:
+      - say:
+          en-US: Welcome to the professional portfolio of Anas Tag, a Full-Stack and Backend Software Engineer.
+          fr-CA: Bienvenue sur le portfolio professionnel d'Anas Tag, ingénieur logiciel full-stack et backend.
+        show:
+          role: heading
+          name: Anas Tag
+      - say:
+          en-US: With over four years of experience, Anas specializes in building robust business applications and backend services.
+          fr-CA: Avec plus de quatre ans d'expérience, Anas se spécialise dans la création d'applications métier robustes et de services backend.
+        show:
+          role: heading
+          name: Full-Stack & Backend Software Engineer
+      - say:
+          en-US: His core expertise centers on Java, Spring Boot, React, TypeScript, and scalable cloud delivery architectures.
+          fr-CA: Son expertise principale repose sur Java, Spring Boot, React, TypeScript et les architectures infonuagiques évolutives.
+        show:
+          css: "p[class*='description']"
+      - say:
+          en-US: He is based in Canada and available for software engineering roles nationwide without requiring visa sponsorship.
+          fr-CA: Il est établi au Canada et disponible pour des postes en génie logiciel à travers le pays sans parrainage.
+        show:
+          css: "p[class*='availability']"
+      - say:
+          en-US: Visitors can quickly access his complete résumé or get in touch through the direct contact links.
+          fr-CA: Les visiteurs peuvent rapidement consulter son curriculum vitæ complet ou le joindre grâce aux liens de contact direct.
+        show:
+          role: button
+          name: View résumé
+  - id: work-experience
+    title:
+      en-US: Work Experience
+      fr-CA: Expérience professionnelle
+    start: /portfolio/
+    shots:
+      - say:
+          en-US: The experience section highlights Anas's professional trajectory and impactful engineering contributions.
+          fr-CA: La section expérience met en lumière le parcours professionnel d'Anas et ses contributions concrètes en ingénierie.
+        scroll:
+          role: heading
+          name: Experience & Selected Projects
+      - say:
+          en-US: At Fennec Global, he serves as a Full-Stack Software Engineer building multi-tenant business platforms.
+          fr-CA: Chez Fennec Global, il œuvre en tant qu'ingénieur logiciel full-stack sur des plateformes d'affaires multilocataires.
+        show:
+          role: heading
+          name: Full-Stack Software Engineer
+      - say:
+          en-US: His responsibilities include architecting Java and Spring Boot microservices, secure authentication, and complex relational workflows.
+          fr-CA: Ses responsabilités comprennent la conception de microservices Java et Spring Boot, l'authentification sécurisée et les flux relationnels complexes.
+        show:
+          text: Fennec Global — Remote
+      - say:
+          en-US: He also built comprehensive enterprise systems like the Madrasti Management System for school operations and attendance.
+          fr-CA: Il a également développé des systèmes d'entreprise complets comme la plateforme Madrasti pour la gestion scolaire.
+        show:
+          role: heading
+          name: Madrasti Management System (MMS)
+      - say:
+          en-US: Throughout his career, he has continuously delivered reliable code supported by automated CI and CD pipelines.
+          fr-CA: Tout au long de son parcours, il a livré du code fiable soutenu par des pipelines d'intégration et de déploiement continus.
+        show:
+          text: 2022 – Present
+  - id: academic-education
+    title:
+      en-US: Academic Education
+      fr-CA: Formation académique
+    start: /portfolio/
+    shots:
+      - say:
+          en-US: Anas's academic background provides a rigorous theoretical foundation in computer science and cyber security.
+          fr-CA: Le parcours académique d'Anas offre de solides fondations théoriques en informatique et en cybersécurité.
+        scroll:
+          role: heading
+          name: Education
+      - say:
+          en-US: He earned a Master of Science in Network and Information Security from the University of Larbi Tebessi.
+          fr-CA: Il est titulaire d'une maîtrise en sécurité des réseaux et de l'information de l'Université Larbi Tebessi.
+        show:
+          text: "Master’s in Network and Information Security · 2023–2025"
+      - say:
+          en-US: Previously, he completed a Bachelor of Science in Information Systems and Software Engineering at the same institution.
+          fr-CA: Auparavant, il a obtenu un baccalauréat en systèmes d'information et génie logiciel au sein du même établissement.
+        show:
+          text: "Bachelor’s in Information Systems and Software Engineering · 2020–2023"
+      - say:
+          en-US: He also holds a Higher Technician Diploma in Information Systems with a specialization in web and media.
+          fr-CA: Il possède également un diplôme de technicien supérieur en systèmes d'information spécialisé en web et médias.
+        show:
+          text: "Higher Technician Diploma in Information Systems · Web & Media · August 2024 · Very Good"
+      - say:
+          en-US: This extensive academic training underpins his strong focus on system architecture, data protection, and secure coding practices.
+          fr-CA: Cette riche formation universitaire renforce sa maîtrise de l'architecture logicielle, de la sécurité et des bonnes pratiques de code.
+        show:
+          role: heading
+          name: Education
+  - id: technical-skills
+    title:
+      en-US: Technical Skills
+      fr-CA: Compétences techniques
+    start: /portfolio/
+    shots:
+      - say:
+          en-US: The technical skills section organizes Anas's proficiencies across key software engineering domains.
+          fr-CA: La section des compétences techniques organise le savoir-faire d'Anas par domaines clés de l'ingénierie logicielle.
+        scroll:
+          role: heading
+          name: Skills
+      - say:
+          en-US: His backend stack features modern Java, Spring Boot, Spring Security, RESTful web services, and Node.js.
+          fr-CA: Sa pile backend s'appuie sur Java moderne, Spring Boot, Spring Security, les API REST et Node.js.
+        show:
+          text: Backend
+      - say:
+          en-US: On the frontend, he develops interactive user interfaces using React, TypeScript, React Native, and Electron.
+          fr-CA: Côté interface, il conçoit des applications réactives avec React, TypeScript, React Native et Electron.
+        show:
+          text: Frontend & Mobile
+      - say:
+          en-US: He manages both relational and document databases, including PostgreSQL, MySQL, and MongoDB.
+          fr-CA: Il maîtrise les bases de données relationnelles et documentaires, notamment PostgreSQL, MySQL et MongoDB.
+        show:
+          text: Databases
+      - say:
+          en-US: DevOps practices are integral to his workflow, leveraging Docker, AWS, Jenkins, and automated CI and CD pipelines.
+          fr-CA: Les pratiques DevOps font partie intégrante de son travail grâce à Docker, AWS, Jenkins et des pipelines automatisés.
+        show:
+          text: Cloud & Delivery
+  - id: certifications
+    title:
+      en-US: Certifications
+      fr-CA: Certifications
+    start: /portfolio/
+    shots:
+      - say:
+          en-US: Industry certifications validate Anas's technical expertise against recognized cloud and networking standards.
+          fr-CA: Les certifications professionnelles valident l'expertise technique d'Anas selon les normes reconnues de l'industrie.
+        scroll:
+          role: heading
+          name: Certifications
+      - say:
+          en-US: He is an AWS Certified Solutions Architect Associate, demonstrating proficiency in scalable cloud system design.
+          fr-CA: Il est certifié AWS Solutions Architect Associate, démontrant sa maîtrise de la conception infonuagique évolutive.
+        show:
+          role: heading
+          name: AWS Certified Solutions Architect – Associate
+      - say:
+          en-US: This certification confirms hands-on ability to deploy cost-effective, highly available AWS architectures.
+          fr-CA: Cette certification confirme sa capacité pratique à déployer des architectures AWS hautement disponibles et économiques.
+        show:
+          text: Amazon Web Services (AWS)
+      - say:
+          en-US: In addition, he holds Cisco CCNA credentials in enterprise networking, network security, and automation.
+          fr-CA: De plus, il détient les certifications Cisco CCNA en réseaux d'entreprise, sécurité réseau et automatisation.
+        show:
+          role: heading
+          name: "CCNA: Enterprise Networking, Security, and Automation"
+      - say:
+          en-US: These credentials reflect a deep commitment to ongoing professional development and technical excellence.
+          fr-CA: Ces titres attestent d'un engagement constant envers le perfectionnement continu et l'excellence technique.
+        show:
+          text: Cisco
+  - id: software-projects
+    title:
+      en-US: Software Projects
+      fr-CA: Projets logiciels
+    start: /portfolio/projects/
+    shots:
+      - say:
+          en-US: The projects page presents key software applications developed by Anas across diverse business domains.
+          fr-CA: La page des projets présente les principales applications logicielles développées par Anas dans divers secteurs.
+        show:
+          role: heading
+          name: Projects
+      - say:
+          en-US: Technicel is a technician management platform built with Spring Boot and React to coordinate field operations and work orders.
+          fr-CA: Technicel est une plateforme de gestion pour techniciens conçue avec Spring Boot et React pour coordonner les interventions.
+        show:
+          role: heading
+          name: Technicel
+      - say:
+          en-US: For the Investech Hackathon, he developed an index admission financial analytics dashboard using TypeScript and Node.js.
+          fr-CA: Pour le hackathon Investech, il a conçu un tableau de bord analytique financier en TypeScript et Node.js.
+        show:
+          role: heading
+          name: WSP Index Admission Analysis
+      - say:
+          en-US: The Madrasti desktop platform showcases an end-to-end architecture with Java 21, Electron, offline storage, and Playwright tests.
+          fr-CA: La plateforme de bureau Madrasti met en valeur une architecture complète avec Java 21, Electron et des tests Playwright.
+        show:
+          role: heading
+          name: Madrasti Management System (MMS)
+      - say:
+          en-US: Each project includes direct links to live demonstrations and publicly accessible GitHub source code repositories.
+          fr-CA: Chaque projet comporte des liens directs vers des démonstrations interactives et le code source sur GitHub.
+        show:
+          role: heading
+          name: FennecGo
+  - id: github-contributions
+    title:
+      en-US: GitHub Contributions
+      fr-CA: Contributions GitHub
+    start: /portfolio/github/
+    shots:
+      - say:
+          en-US: The GitHub page displays Anas's open-source activity and public repository portfolio.
+          fr-CA: La page GitHub illustre l'activité open source d'Anas ainsi que l'ensemble de ses dépôts publics.
+        show:
+          css: "div[class*='user']"
+      - say:
+          en-US: A curated collection of public repositories is presented with live GitHub metrics, stargazers, and fork statistics.
+          fr-CA: Une sélection de dépôts publics est présentée avec leurs métriques en direct, leurs étoiles et leurs embranchements.
+        show:
+          role: heading
+          name: Repositories
+      - say:
+          en-US: Visitors can adjust repository display filters to inspect individual projects, documentation, and technical implementations.
+          fr-CA: Les visiteurs peuvent filtrer l'affichage des dépôts pour examiner en détail le code source et la documentation.
+        show:
+          role: button
+          name: "10"
+      - say:
+          en-US: The contribution activity heatmap visualizes consistent code commits and active development over the past year.
+          fr-CA: Le calendrier d'activité met en valeur des contributions de code régulières tout au long de la dernière année.
+        scroll:
+          role: heading
+          name: Contribution Activity
+      - say:
+          en-US: This transparent GitHub record confirms a continuous drive to build, refine, and deliver high-quality software solutions.
+          fr-CA: Ce bilan GitHub témoigne d'un engagement constant à concevoir, perfectionner et livrer des logiciels de qualité.
+        show:
+          css: "div[class*='contributions']"
+quiz:
+  - question:
+      en-US: What role and technical specialization does Anas Tag primarily showcase in this portfolio?
+      fr-CA: Quel rôle et quelle spécialisation technique Anas Tag met-il principalement en valeur dans ce portfolio ?
+    choices:
+      en-US:
+        - Full-Stack and Backend Software Engineer specializing in Java, Spring Boot, and React
+        - Mobile Game Developer specializing in 3D physics engines
+        - Hardware Infrastructure Specialist focusing on data center cabling
+      fr-CA:
+        - Ingénieur logiciel full-stack et backend spécialisé en Java, Spring Boot et React
+        - Développeur de jeux mobiles spécialisé dans les moteurs physiques 3D
+        - Spécialiste d'infrastructure matérielle axé sur le câblage de centres de données
+    answer: 0
+  - question:
+      en-US: Where can visitors explore Anas Tag's public repositories, star counts, and commit heatmap?
+      fr-CA: Où les visiteurs peuvent-ils examiner les dépôts publics, les étoiles et le calendrier de contributions d'Anas Tag ?
+    choices:
+      en-US:
+        - Under the Terminal settings configuration tab
+        - On the dedicated GitHub page featuring repository cards and the activity calendar
+        - Inside the static assets downloads directory
+      fr-CA:
+        - Sous l'onglet de configuration des paramètres du terminal
+        - Sur la page GitHub dédiée présentant les fiches de dépôts et le calendrier d'activité
+        - Dans le répertoire des téléchargements de fichiers statiques
+    answer: 1
