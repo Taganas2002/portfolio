@@ -1,0 +1,7 @@
+chapters:
+  - number: 1
+    title: {"en-US":"Get started","fr-CA":"Premiers pas"}
+    tutorials:
+      - id: first-look
+        icon: home
+        description: {"en-US":"A first look at the app.","fr-CA":"Un premier coup d'œil à l'application."}
