@@ -1,0 +1,139 @@
+# Draft by Ondaclip: review before shooting.
+id: portfolio-overview
+account: viewer
+title:
+  en-US: Portfolio overview
+  fr-FR: Présentation du portfolio
+clock: "09:30"
+steps:
+  - id: experience
+    title:
+      en-US: Professional experience
+      fr-FR: Expérience professionnelle
+    start: /
+    shots:
+      - say:
+          en-US: Welcome to Anas Tag's developer portfolio, showcasing over four years of software engineering experience.
+          fr-FR: Bienvenue sur le portfolio d'Anas Tag, mettant en valeur plus de quatre ans d'expérience en ingénierie logicielle.
+        show: { role: "heading", name: "Anas Tag" }
+      - say:
+          en-US: As a full-stack and backend software engineer, he builds business applications, REST APIs, and scalable services.
+          fr-FR: En tant qu'ingénieur logiciel full-stack et backend, il conçoit des applications métier, des API REST et des services évolutifs.
+        show: { text: "Experience & Selected Projects" }
+      - say:
+          en-US: At Fennec Global, he develops multi-tenant business platform features using Java, Spring Boot, React, and TypeScript.
+          fr-FR: Chez Fennec Global, il développe des fonctionnalités multi-locataires avec Java, Spring Boot, React et TypeScript.
+        show: { text: "Fennec Global — Remote" }
+      - say:
+          en-US: His practical experience includes school management platforms, digital wallet prototypes, and containerized deployments with Docker and AWS.
+          fr-FR: Son expérience pratique comprend des plateformes scolaires, des portefeuilles numériques et des déploiements avec Docker et AWS.
+        show: { text: "Madrasti Management System (MMS)" }
+      - say:
+          en-US: He regularly works with SQL databases, Jenkins CI/CD pipelines, and automated end-to-end testing.
+          fr-FR: Il travaille régulièrement avec des bases de données SQL, des pipelines CI/CD Jenkins et des tests de bout en bout.
+        show: { text: "Skills" }
+  - id: education
+    title:
+      en-US: Education and university
+      fr-FR: Formation et université
+    start: /
+    shots:
+      - say:
+          en-US: The education section outlines Anas Tag's academic background and specialized university degrees.
+          fr-FR: La section formation présente le parcours académique d'Anas Tag et ses diplômes universitaires spécialisés.
+        show: { role: "heading", name: "Education" }
+      - say:
+          en-US: He earned a Master's degree in Network and Information Security from the University of Larbi Tebessi.
+          fr-FR: Il a obtenu un master en sécurité des réseaux et des systèmes d'information à l'Université de Larbi Tebessi.
+        show: { text: "University of Larbi Tebessi" }
+      - say:
+          en-US: At the same university, he previously completed his Bachelor's degree in Information Systems and Software Engineering.
+          fr-FR: Dans cette même université, il a auparavant validé sa licence en systèmes d'information et génie logiciel.
+        show: { text: "Bachelor’s in Information Systems and Software Engineering · 2020–2023" }
+      - say:
+          en-US: He also earned a Higher Technician Diploma in Information Systems, graduating with very good standing.
+          fr-FR: Il est également titulaire d'un brevet de technicien supérieur en systèmes d'information, obtenu avec mention très bien.
+        show: { text: "Higher Technician Diploma in Information Systems · Web & Media · August 2024 · Very Good" }
+      - say:
+          en-US: In addition to his degrees, he holds professional certifications including AWS Certified Solutions Architect and multiple Cisco CCNA credentials.
+          fr-FR: En plus de ses diplômes, il détient des certifications professionnelles dont AWS Solutions Architect et plusieurs titres Cisco CCNA.
+        show: { role: "heading", name: "Certifications" }
+  - id: projects
+    title:
+      en-US: Featured projects
+      fr-FR: Projets mis en avant
+    start: /projects
+    shots:
+      - say:
+          en-US: Navigating to the projects page reveals selected applications and production systems developed by Anas Tag.
+          fr-FR: En accédant à la page des projets, on découvre une sélection d'applications et de systèmes développés par Anas Tag.
+        show: { role: "heading", name: "Projects" }
+      - say:
+          en-US: Technicel is a technician management platform with role-based access for tracking field operations and active work orders.
+          fr-FR: Technicel est une plateforme de gestion des techniciens avec des accès basés sur les rôles pour suivre les opérations de terrain.
+        show: { text: "Technicel" }
+      - say:
+          en-US: The Madrasti Management System provides desktop school administration with student timetables, attendance tracking, and QR check-in.
+          fr-FR: Le Madrasti Management System offre une administration scolaire sur bureau avec gestion des emplois du temps et pointage par code QR.
+        show: { text: "Madrasti Management System (MMS)" }
+      - say:
+          en-US: FennecGo is a fintech wallet prototype supporting balances, QR top-ups, peer-to-peer transfers, and agent commissions.
+          fr-FR: FennecGo est un prototype de portefeuille fintech prenant en charge les soldes, recharges QR et transferts entre pairs.
+        show: { text: "FennecGo" }
+      - say:
+          en-US: Each project includes direct links to live demonstrations and public source code repositories.
+          fr-FR: Chaque projet comprend des liens directs vers des démonstrations en ligne et des dépôts de code source publics.
+        show: { role: "link", name: "Source code" }
+  - id: github
+    title:
+      en-US: GitHub and repositories
+      fr-FR: GitHub et dépôts
+    start: /github
+    shots:
+      - say:
+          en-US: Opening the GitHub page connects directly to Anas Tag's open-source projects and developer activity.
+          fr-FR: Ouvrir la page GitHub permet d'accéder directement aux projets open source et à l'activité de développement d'Anas Tag.
+        show: { text: "Taganas2002" }
+      - say:
+          en-US: The header displays his GitHub profile link along with total public repositories and followers.
+          fr-FR: L'en-tête affiche le lien vers son profil GitHub ainsi que le nombre total de dépôts publics et d'abonnés.
+        show: { text: "Taganas2002" }
+      - say:
+          en-US: The repositories section lists individual project cards sorted by popularity and recent updates.
+          fr-FR: La section des dépôts présente les fiches de chaque projet triées par popularité et mises à jour récentes.
+        show: { role: "heading", name: "Repositories" }
+      - say:
+          en-US: Each repository card provides quick access to star counts, forks, and external project source links.
+          fr-FR: Chaque carte de dépôt donne un accès rapide aux étoiles, aux forks et aux liens directs vers le code source du projet.
+        show: { role: "heading", name: "Repositories" }
+      - say:
+          en-US: An interactive contribution calendar highlights his commit frequency and coding consistency over the past year.
+          fr-FR: Un calendrier interactif des contributions illustre la fréquence de ses commits et sa régularité de développement au fil de l'année.
+        show: { text: "Contribution Activity" }
+quiz:
+  - question:
+      en-US: Which university awarded Anas Tag his Master's and Bachelor's degrees?
+      fr-FR: Quelle université a décerné à Anas Tag son master et sa licence ?
+    choices:
+      en-US:
+        - University of Larbi Tebessi
+        - University of Ottawa
+        - McGill University
+      fr-FR:
+        - Université de Larbi Tebessi
+        - Université d'Ottawa
+        - Université McGill
+    answer: 0
+  - question:
+      en-US: Which private school management platform did Anas Tag develop?
+      fr-FR: Quelle plateforme de gestion d'écoles privées Anas Tag a-t-il développée ?
+    choices:
+      en-US:
+        - Technicel
+        - Madrasti Management System (MMS)
+        - FennecGo
+      fr-FR:
+        - Technicel
+        - Madrasti Management System (MMS)
+        - FennecGo
+    answer: 1
