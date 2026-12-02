@@ -1,0 +1,31 @@
+# Settings of the video tutorials of Test (Ondaclip).
+# Format: https://ondaclip.com/docs/configuration/ . Change it by pull request,
+# or from the studio (it opens the pull request). Never put a secret here:
+# demo accounts stay in Secret Manager.
+version: 1
+locales:
+  - en-US
+  - fr-FR
+appEnvironment: dev
+devGuard:
+  envKey: TUTO_BASE_ENV
+  appHostPattern: ^taganas2002\.github\.io$
+apiPattern: /api/
+safeEmail: "@example\\.com$"
+signIn: none
+homePath: /portfolio/
+voice:
+  project: ondaclipapp
+cloud:
+  project: ondaclipapp
+  appUrl: https://taganas2002.github.io
+publish:
+  targets:
+    dev: gs://ondaclipapp-ondaclip-cloud/test
+freshness:
+  manifest: gs://ondaclipapp-ondaclip-cloud/test/manifest.json
+products:
+  app:
+    name: Test
+    tutorials: tutorials
+    publication: publication.yaml
