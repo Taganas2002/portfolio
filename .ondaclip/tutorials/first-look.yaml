@@ -5,7 +5,7 @@ title: {"en-US":"A first look","fr-CA":"Un premier coup d'œil"}
 steps:
   - id: home
     title: {"en-US":"The home page","fr-CA":"La page d'accueil"}
-    start: /
+    start: /portfolio/
     shots:
       - say: {"en-US":"This is the home page of the app. The next tutorials show its main screens.","fr-CA":"Voici la page d'accueil de l'application. Les prochains tutoriels montrent ses écrans principaux."}
         show: { css: "body" }
