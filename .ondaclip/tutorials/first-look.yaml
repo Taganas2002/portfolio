@@ -1,0 +1,11 @@
+# Example tutorial made by Ondaclip: replace it with real ones (New need)
+id: first-look
+account: viewer
+title: {"en-US":"A first look","fr-FR":"Un premier coup d'œil"}
+steps:
+  - id: home
+    title: {"en-US":"The home page","fr-FR":"La page d'accueil"}
+    start: /
+    shots:
+      - say: {"en-US":"This is the home page of the app. The next tutorials show its main screens.","fr-FR":"Voici la page d'accueil de l'application. Les prochains tutoriels montrent ses écrans principaux."}
+        show: { css: "body" }
