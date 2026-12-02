@@ -1,6 +1,6 @@
 # Example tutorial made by Ondaclip: replace it with real ones (New need)
 id: first-look
-account: demo
+account: viewer
 title: {"en-US":"A first look","fr-CA":"Un premier coup d'œil"}
 steps:
   - id: home
