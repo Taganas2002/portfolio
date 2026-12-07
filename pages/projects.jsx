@@ -5,7 +5,7 @@ import styles from '../styles/ProjectsPage.module.css';
 const ProjectsPage = ({ sections }) => {
   return (
     <>
-      <div className={styles.header}>
+      <div className={styles.header} data-ondaclip-id="projects-heading-title">
         <h3>Projects</h3>
       </div>
 

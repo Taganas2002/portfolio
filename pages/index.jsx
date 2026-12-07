@@ -98,8 +98,8 @@ export default function HomePage({ experience }) {
         {isMounted && isDesktop && <ParticlesBackground />}
         <div className={styles.heroContent}>
           <div className={styles.textSection}>
-            <h1 className={styles.name}>Anas Tag</h1>
-            <h2 className={styles.title}>Full-Stack & Backend Software Engineer</h2>
+            <h1 className={styles.name} data-ondaclip-id="home-name-title">Anas Tag</h1>
+            <h2 className={styles.title} data-ondaclip-id="home-role-title">Full-Stack & Backend Software Engineer</h2>
 
             <p className={styles.description}>{SUMMARY}</p>
             <p className={styles.availability}>{AVAILABILITY}</p>
@@ -124,7 +124,7 @@ export default function HomePage({ experience }) {
             </div>
           </div>
 
-          <div className={styles.imageSection}>
+          <div className={styles.imageSection} data-ondaclip-id="home-photo-area">
             <div className={styles.imageWrapper}>
               {photoAvailable ? (
                 <Image
@@ -144,8 +144,8 @@ export default function HomePage({ experience }) {
         </div>
       </div>
 
-      <div className={styles.experience}>
-        <h2 className={styles.sectionTitle}>Experience & Selected Projects</h2>
+      <div className={styles.experience} data-ondaclip-id="home-experience-area">
+        <h2 className={styles.sectionTitle} data-ondaclip-id="home-experience-title">Experience & Selected Projects</h2>
 
         <div className={styles.timeline}>
           {experience.map((item) => (

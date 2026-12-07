@@ -42,7 +42,7 @@ const ContactPage = () => {
           <p>{SUMMARY}</p>
         </div>
 
-        <div className={styles.contactGrid}>
+        <div className={styles.contactGrid} data-ondaclip-id="contact-methods-area">
           {contactMethods.map((method) => (
             <a
               key={method.name}
@@ -50,6 +50,7 @@ const ContactPage = () => {
               target="_blank"
               rel="noopener noreferrer"
               className={styles.contactCard}
+              data-ondaclip-id={`contact-${method.name.toLowerCase()}-link`}
             >
               <div className={styles.cardIcon}>{method.icon}</div>
               <div className={styles.cardContent}>

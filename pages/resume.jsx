@@ -23,15 +23,20 @@ const ResumePage = () => {
   };
 
   return (
-    <div className={styles.container}>
+    <div className={styles.container} data-ondaclip-id="resume-page-area">
       <div className={styles.header}>
-        <h3>Resume</h3>
-        <a href={myResume} className={styles.downloadButton} download="Anas_Tag_Full_Stack_Software_Engineer.pdf">
+        <h3 data-ondaclip-id="resume-heading-title">Resume</h3>
+        <a
+          href={myResume}
+          className={styles.downloadButton}
+          download="Anas_Tag_Full_Stack_Software_Engineer.pdf"
+          data-ondaclip-id="resume-download-link"
+        >
           Download PDF
         </a>
       </div>
 
-      <div className={styles.pdfContainer}>
+      <div className={styles.pdfContainer} data-ondaclip-id="resume-pdf-area">
         <Document
           file={myResume}
           onLoadSuccess={onDocumentLoadSuccess}

@@ -1,0 +1,55 @@
+# Short English tour of the live portfolio site (no login).
+id: portfolio-walkthrough
+locales: [en-US]
+title: { en-US: Portfolio walkthrough }
+clock: "09:30"
+pace: brisk
+steps:
+  - id: home-intro
+    title: { en-US: Meet Anas Tag }
+    start: /portfolio/
+    shots:
+      - say: { en-US: This is Anas Tag's portfolio. }
+        show: { role: heading, name: Anas Tag }
+      - say: { en-US: He is a Full-Stack and Backend Software Engineer. }
+        show: { role: heading, name: Full-Stack & Backend Software Engineer }
+      - say: { en-US: Here is his profile photo. }
+        show: { css: "img[alt='Anas Tag']" }
+
+  - id: experience
+    title: { en-US: Experience }
+    shots:
+      - say: { en-US: Scroll down to Experience and Selected Projects. }
+        scroll: { role: heading, name: Experience & Selected Projects }
+
+  - id: projects
+    title: { en-US: Projects }
+    shots:
+      - say: { en-US: Open the projects.py tab. }
+        click: { role: tab, name: projects.py }
+      - say: { en-US: Technicel is one of the project cards. }
+        show: { role: heading, name: Technicel }
+      - say: { en-US: Each card shows a screenshot, a short description, and Source code or Demo. }
+        show: { role: heading, name: WSP Index Admission Analysis }
+
+  - id: resume
+    title: { en-US: Résumé }
+    shots:
+      - say: { en-US: Open resume.html to view the résumé. }
+        click: { role: tab, name: resume.html }
+      - say: { en-US: Download the PDF with this button. }
+        show: { role: link, name: Download PDF }
+
+  - id: contact
+    title: { en-US: Contact }
+    shots:
+      - say: { en-US: Open contact.yml for ways to reach Anas. }
+        click: { role: tab, name: contact.yml }
+      - say: { en-US: Reach him by email, LinkedIn, or GitHub. }
+        show: { role: heading, name: Email }
+
+  - id: back-home
+    title: { en-US: Back home }
+    shots:
+      - say: { en-US: End the tour back on home.jsx. }
+        click: { role: tab, name: home.jsx }

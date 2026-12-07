@@ -1,0 +1,9 @@
+chapters:
+  - number: 1
+    title: { en-US: Portfolio, fr-FR: Portfolio }
+    tutorials:
+      - id: portfolio-walkthrough
+        icon: home
+        description:
+          en-US: A short tour of the home, projects, résumé, and contact pages.
+          fr-FR: Une courte visite des pages d'accueil, projets, CV et contact.

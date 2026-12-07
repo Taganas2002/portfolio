@@ -60,7 +60,10 @@ const Explorer = ({ isOpen = true }) => {
         >
           {explorerItems.map((item) => (
             <Link href={item.path} key={item.name}>
-              <div className={styles.file}>
+              <div
+                className={styles.file}
+                data-ondaclip-id={`explorer-${item.name.replace('.', '-')}-item`}
+              >
                 <Image
                   src={asset(`/${item.icon}`)}
                   alt={item.name}

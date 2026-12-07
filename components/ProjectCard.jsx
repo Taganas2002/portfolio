@@ -12,8 +12,12 @@ function projectMark(name) {
 const ProjectCard = ({ project }) => {
   const image = project.image ? asset(project.image) : '';
   const hasLinks = project.source_code || project.demo || project.scholar || project.pypi;
+  const slug = String(project.name || project.id)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
   return (
-    <div className={styles.card}>
+    <div className={styles.card} data-ondaclip-id={`projects-${slug}-card`}>
       {image ? (
         <Image src={image}
           height={300}
@@ -24,9 +28,9 @@ const ProjectCard = ({ project }) => {
         <div className={styles.placeholder} aria-hidden="true">{projectMark(project.name)}</div>
       )}
       <div className={styles.content}>
-        <h3>{project.name}</h3>
+        <h3 data-ondaclip-id={`projects-${slug}-title`}>{project.name}</h3>
         {project.subtitle && <p className={styles.subtitle}>{project.subtitle}</p>}
-        <p>{project.description}</p>
+        <p data-ondaclip-id={`projects-${slug}-description`}>{project.description}</p>
         <div className={styles.tags}>
           {project.tags.map((tag) => (
             <span key={tag} className={tag}>
@@ -34,13 +38,14 @@ const ProjectCard = ({ project }) => {
             </span>
           ))}
         </div>
-        {hasLinks && <div className={styles.cta}>
+        {hasLinks && <div className={styles.cta} data-ondaclip-id={`projects-${slug}-cta`}>
           {project.source_code && (
             <a
               href={project.source_code}
               target="_blank"
               rel="noopener noreferrer"
               className={styles.underline}
+              data-ondaclip-id={`projects-${slug}-source-link`}
             >
               Source code
             </a>
@@ -51,6 +56,7 @@ const ProjectCard = ({ project }) => {
               target="_blank"
               rel="noopener noreferrer"
               className={styles.underline}
+              data-ondaclip-id={`projects-${slug}-demo-link`}
             >
               Demo
             </a>

@@ -56,6 +56,7 @@ const Tab = ({ icon, filename, path, index, isDragging, isDragOver, onDragStart,
       ref={tabRef}
       role="tab"
       aria-label={filename}
+      data-ondaclip-id={`nav-${filename.replace('.', '-')}-tab`}
       draggable
       onMouseDown={handleMouseDown}
       onClick={handleClick}
