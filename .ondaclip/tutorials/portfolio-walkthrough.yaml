@@ -37,6 +37,8 @@ steps:
     shots:
       - say: { en-US: Open resume.html to view the résumé. }
         click: { role: tab, name: resume.html }
+      - say: { en-US: The first lines show Anas Tag and his role as a Full-Stack Software Engineer. }
+        show: { role: heading, name: Resume }
       - say: { en-US: Download the PDF with this button. }
         show: { role: link, name: Download PDF }
 
